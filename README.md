@@ -1,34 +1,27 @@
-# Sen | Backend-focused developer
+# Nguyen Van Huy Quang (Sen)
 
-## About Me
+**AI Engineer · Applied ML, LLM systems, and model evaluation**
 
-I build Python APIs and TypeScript web apps for operational workflows.
-I focus on validating inputs, tracking changes, and surfacing exceptions for review.
+I’m an AI engineer at Chống Lừa Đảo, where I build and evaluate models that detect scam websites. I build tool-using AI applications and co-author research on retrieval reliability and object detection. I hold a Bachelor of Computer Science with a major in Artificial Intelligence from Swinburne University of Technology.
+
+## Selected Work
+
+- **URLVanguard · Chống Lừa Đảo** — Contributed to a scam-website detection system that combines URL signals with page content. The team won third place in the Promising Digital Technology Product category at Nhân Tài Đất Việt 2025. [Live tool](https://ai.chongluadao.vn) · [Award coverage](https://tuoitre.vn/lam-cong-cu-phat-hien-trang-web-lua-dao-nhom-sinh-vien-dat-giai-thuong-nhan-tai-dat-viet-2025-20251027232622094.htm)
+- **Fincha** — Built a financial research and portfolio analysis platform with 18 tool-calling agents, a contract-tested FastAPI backend, a Next.js frontend, and Datadog tracing for model calls and tool execution.
+- **Sentinel** — Prototyped anomaly detection and LLM-assisted incident triage on simulated service telemetry, with an evaluation harness for comparing investigation approaches. [Repository](https://github.com/NVHuyQuang/Sentinel)
+- **Invoice Processor** — Built a Python pipeline that extracts invoice data with OCR, redacts sensitive fields before LLM processing, and validates totals before exporting Excel reports. [Repository](https://github.com/NVHuyQuang/invoice-proc)
+
+## Selected Publications
+
+- **TERA-RAG** · Co-author, IEEE JCSSE 2026. Evaluated multi-agent retrieval-augmented generation for financial question answering with stale or conflicting evidence. [IEEE paper](https://doi.org/10.1109/JCSSE68839.2026.11596782)
+- **IP102-TailDet** · Co-author, *Array* (Elsevier), 2026. Audited a benchmark for data leakage and evaluated object detection on rare insect pest classes. [Journal paper](https://doi.org/10.1016/j.array.2026.101246)
 
 ## Tech Stack
 
-- **Languages** Python, TypeScript, SQL
-- **Web and data** FastAPI, Next.js, React, PostgreSQL, Supabase
-- **OCR, ML, and testing** PaddleOCR, scikit-learn, LangGraph, pytest, Playwright
-
-## Featured Projects
-
-### Warehouse Inventory Control
-
-Tracks stock requests, approvals, and counts against a PostgreSQL inventory ledger. Built with TypeScript, Next.js, and Supabase. [Repository](https://github.com/NVHuyQuang/4P-warehouse-manage) · [Live prototype with sample data](https://4p-warehouse-manage.vercel.app)
-
-### Invoice Processor
-
-Extracts invoice data, redacts sensitive fields before LLM processing, and checks totals locally before exporting Excel reports. Built with Python, FastAPI, and PaddleOCR. [Repository](https://github.com/NVHuyQuang/invoice-proc)
-
-### Sentinel
-
-Explores anomaly detection and LLM-assisted incident triage on simulated service telemetry. Includes an evaluation harness for comparing investigation approaches. Built with Python, scikit-learn, and LangGraph. [Repository](https://github.com/NVHuyQuang/Sentinel)
-
-## Proof
-
-- Contributed a backend change through a [merged pull request in Langbiang Farm Backend API](https://github.com/magicology-organization/langbiang-farm-backend-api/pull/1).
+- **ML and LLMs** scikit-learn, OpenCV, LlamaIndex, LangGraph, OpenAI API
+- **Application development** Python, TypeScript, SQL, FastAPI, PostgreSQL, Next.js
+- **Testing and operations** pytest, OpenAPI contract testing, Docker, Datadog APM
 
 ## Connect
 
-[GitHub · @NVHuyQuang](https://github.com/NVHuyQuang)
+[LinkedIn](https://linkedin.com/in/sen4505) · [GitHub](https://github.com/NVHuyQuang)
